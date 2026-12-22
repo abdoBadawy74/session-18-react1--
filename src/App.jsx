@@ -2,6 +2,9 @@
 // import CourseCard from './components/CourseCard'
 // import ProductCard from './components/ProductCard';
 
+import Header from "./components/Header";
+import Counter from "./components/Counter"
+
 // import backgroundImage from "./assets/images/background.png"
 // import Counter from './components/Counter';
 // import Student from './components/Student';
@@ -61,10 +64,18 @@
 // export default App
 
 // ------------------------------------------------------------
-
+import "./App.css"
 export default function App() {
   return (
-    <div>App</div>
+    <main>
+      <Header />
+
+      <section className="dashboard">
+        <Counter title={"students"} intialValue={20} />
+        <Counter title={"Courses"} intialValue={5} />
+        <Counter title={"Projects"} intialValue={0} />
+      </section>
+    </main>
   )
 }
 
