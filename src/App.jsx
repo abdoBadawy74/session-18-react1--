@@ -4,6 +4,7 @@
 
 import Header from "./components/Header";
 import Counter from "./components/Counter"
+import { useState } from "react";
 
 // import backgroundImage from "./assets/images/background.png"
 // import Counter from './components/Counter';
@@ -64,18 +65,97 @@ import Counter from "./components/Counter"
 // export default App
 
 // ------------------------------------------------------------
-import "./App.css"
+// import "./App.css"
+// export default function App() {
+//   return (
+//     <main>
+//       <Header />
+
+//       <section className="dashboard">
+//         <Counter title={"students"} intialValue={20} />
+//         <Counter title={"Courses"} intialValue={5} />
+//         <Counter title={"Projects"} intialValue={0} />
+//       </section>
+//     </main>
+//   )
+// }
+// -----------------------------------------------------
+
+
+
+// export default function App() {
+//   const [isLoggedIn, setIsLoggedIn] = useState(false)
+
+// if (isLoggedIn) {
+//   return <div>
+//     <h1>Welcome Back !</h1>
+//     <button onClick={() => setIsLoggedIn(false)}>Logout</button>
+//   </div>
+// } else {
+//   return <div>
+//     <h1>PLease Login</h1>
+//     <button onClick={() => setIsLoggedIn(true)}>Login</button>
+//   </div>
+// }
+
+// const [isAdmin, setIsAdmin] = useState(false);
+
+
+
+// return (
+// <div>
+//   {isLoggedIn ? (
+//     <div>
+//       <h1>Welcome Back !</h1>
+//       <button onClick={() => setIsLoggedIn(false)}>Logout</button>
+//     </div>
+//   ) : (
+//     <div >
+//       <h1>PLease Login</h1>
+//       <button onClick={() => setIsLoggedIn(true)}>Login</button>
+//     </div>)
+//   }
+
+//   <div className={`p-4 rounded-lg w-fit
+//      ${isLoggedIn ? "bg-green-100 text-green-700" : "bg-red-100 text-red-700"}`}>
+
+
+//     {isLoggedIn ? "ONLINE" : "OFFLINE"}
+//   </div>
+// </div >
+
+
+
+//     <div>
+//       <button onClick={() => setIsAdmin(!isAdmin)}>
+//         toggle Admin
+//       </button>
+
+//       {
+//         isAdmin && (
+//           <div className="bg-blue-100 text-blue-700 w-fit p-2 rounded-lg">
+//             Dashboard
+//           </div>
+//         )
+//       }
+
+
+//     </div>
+
+
+//   )
+
+// }
+
+
+import React from 'react'
+import Notification from "./components/Notification";
+
 export default function App() {
   return (
-    <main>
-      <Header />
-
-      <section className="dashboard">
-        <Counter title={"students"} intialValue={20} />
-        <Counter title={"Courses"} intialValue={5} />
-        <Counter title={"Projects"} intialValue={0} />
-      </section>
-    </main>
+    <div>
+      <Notification />
+    </div>
   )
 }
 
