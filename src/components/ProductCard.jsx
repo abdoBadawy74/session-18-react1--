@@ -20,9 +20,8 @@ import { useState } from "react"
 
 
 
-export default function ProductCard({ name, price, key }) {
+export default function ProductCard({ name, price }) {
 
-    console.log(key)
 
     const [quantity, setQunatity] = useState(1)
     return (
